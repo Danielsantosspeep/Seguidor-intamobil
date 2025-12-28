@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Comprar Seguidores Instagram</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+header {
+  background: linear-gradient(90deg, #ff0080, #ff5500);
+  padding: 20px;
+  text-align: center;
+}
+.container {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+.pacotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.pacote {
+  background: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px #000;
+}
+.preco {
+  font-size: 22px;
+  color: #00ff99;
+}
+button {
+  background: #00ff99;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+button:hover {
+  background: #00cc77;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Comprar Seguidores Instagram</h1>
+  <p>Entrega rápida • Pagamento via Pix</p>
+</header>
+
+<div class="container">
+<h2>Pacotes de Seguidores</h2>
+
+<div class="pacotes">
+  <div class="pacote">
+    <h3>500 Seguidores</h3>
+    <p class="preco">R$ 15,00</p>
+    <button onclick="comprar('500 Seguidores', 15)">Comprar</button>
+  </div>
+
+  <div class="pacote">
+    <h3>1.000 Seguidores</h3>
+    <p class="preco">R$ 25,00</p>
+    <button onclick="comprar('1.000 Seguidores', 25)">Comprar</button>
+  </div>
+
+  <div class="pacote">
+    <h3>5.000 Seguidores</h3>
+    <p class="preco">R$ 99,00</p>
+    <button onclick="comprar('5.000 Seguidores', 99)">Comprar</button>
+  </div>
+</div>
+</div>
+
+<footer>
+© 2025 • Plataforma de Seguidores
+</footer>
+
+<script>
+function comprar(pacote, valor) {
+  const numeroWhats = "5512988590174";
+  const mensagem = encodeURIComponent(
+    "Olá, quero comprar o pacote:\n\n" +
+    "📦 Pacote: " + pacote + "\n" +
+    "💰 Valor: R$ " + valor.toFixed(2) + "\n\n" +
+    "Pagamento via Pix"
+  );
+  window.open("https://wa.me/" + numeroWhats + "?text=" + mensagem, "_blank");
+}
+</script>
+
+</body>
+</html>
